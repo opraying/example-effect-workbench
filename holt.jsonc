@@ -1,0 +1,17 @@
+// Holt declarative project manifest (`example-effect-workbench`, standalone example)
+{
+  "name": "example-effect-workbench",
+  "id": "dev.verx.example.effect-workbench",
+  "title": "Verx: Effect Workbench (MBT)",
+  "version": "0.1.0",
+  "entry": "main.mbt",
+  "output": "example-effect-workbench-main",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "window": [
+    960,
+    640
+  ]
+}

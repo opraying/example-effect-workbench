@@ -1,0 +1,19 @@
+import {
+  "verx/effect" @app_effect,
+  "opraying/verx/capabilities/fs" @sandbox,
+  "opraying/effect/Effect",
+  "opraying/effect/Schema",
+  "opraying/effect/Schedule",
+  "opraying/effect/State",
+  "opraying/effect/Stream",
+  "opraying/effect/Persistence",
+  "opraying/effect-ui/Ui",
+}
+
+pkgtype(kind: "executable")
+
+options(
+  link: { "js": { "format": "esm" } },
+)
+
+supported_targets = "js"

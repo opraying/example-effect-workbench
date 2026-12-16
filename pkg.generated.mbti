@@ -1,0 +1,37 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "opraying/example-effect-workbench"
+
+import {
+  "opraying/effect/Schema",
+}
+
+// Values
+pub fn audit_event_json_schema() -> @Schema.Schema[AuditEvent, String]
+
+pub fn audit_event_schema() -> @Schema.Schema[AuditEvent, @Schema.Wire]
+
+pub fn effect_task_schema() -> @Schema.Schema[EffectTask, @Schema.Wire]
+
+pub fn effect_tasks_json_schema() -> @Schema.Schema[Array[EffectTask], String]
+
+pub fn run() -> Unit
+
+// Errors
+
+// Types and methods
+pub(all) enum AuditEvent {
+  TaskCreated(id~ : Int32, title~ : String)
+  TaskToggled(id~ : Int32, done~ : Bool)
+  SyncCompleted(attempts~ : Int32)
+}
+
+pub(all) struct EffectTask {
+  id : Int32
+  title : String
+  done : Bool
+  priority : String
+}
+
+// Type aliases
+
+// Traits

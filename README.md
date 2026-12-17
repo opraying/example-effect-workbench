@@ -12,7 +12,7 @@ MoonBit + Effect (`verx/effect`) workbench example: Effect programs, Schema, Sch
 > **Registry note:** `verx/effect@0.12.0` is not yet published to the MoonBit registry
 > (its `holt/effect` base is likewise unpublished), so a plain `moon check` cannot resolve it
 > yet. Attach the sibling `holt` checkout's SDK members — e.g. a temporary `moon.work` listing
-> `../holt/exports/effect-mbt` and `../holt/guest/effect` (never commit `moon.work`), or
+> `../../boom/holt/exports/effect-mbt` and `../../boom/holt/guest/effect` (never commit `moon.work`), or
 > `mbt-workspace ws init --extra-member <this-repo>` — until `verx/effect` is published, after
 > which this repo checks fully standalone like the other examples.
 
@@ -27,8 +27,8 @@ App builds (native shells, Hermes bundles, web) go through the `verx` toolchain
 manifest `holt.jsonc` in this repo:
 
 ```bash
-../holt/toolchain/scripts/verx build . --platform macos
-../holt/toolchain/scripts/verx build . --platform web
+../../boom/holt/toolchain/scripts/verx build . --platform macos
+../../boom/holt/toolchain/scripts/verx build . --platform web
 ```
 
 (Or any installed `verx` binary: `verx build . --platform macos`.)

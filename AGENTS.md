@@ -1,7 +1,7 @@
 # example-effect-workbench
 
 Standalone example repository (`opraying/example-effect-workbench`), migrated from `holt` `apps/effect-workbench-mbt`.
-Standalone example under `mbt-examples/` (paired with `boom/holt`, `boom/studio`, and `boom/design-studio`); build and release independently.
+Standalone example repository (paired with the `holt`, `studio`, and `design-studio` checkouts); build and release independently.
 
 - Consume only public SDKs (`opraying/verx`, `verx/effect` for MoonBit; `verx` / `@verx/*` / `@holt/*` published/linked packages for TS). Never import `opraying/holt/*` internals.
 - Check before committing: `moon check --deny-warn --target native` and `--target js` (per `supported_targets`).
